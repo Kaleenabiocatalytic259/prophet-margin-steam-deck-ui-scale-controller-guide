@@ -1,129 +1,114 @@
-# Prophet Margin — Steam Deck UI Scale & Controller Guide
+# 🎮 prophet-margin-steam-deck-ui-scale-controller-guide - Fix Tiny Text and Clunky Controls
 
-<p align="center">
-  <img src="https://i.postimg.cc/43MxKHVn/banner.png" alt="Prophet Margin Steam Deck UI Scale & Controller Guide" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download-Prophet%20Margin%20Deck%20Fix-2ea44f?style=for-the-badge&logo=steam)](https://github.com/Kaleenabiocatalytic259/prophet-margin-steam-deck-ui-scale-controller-guide/releases)
 
-> Windows PC troubleshooting repository focused on **Steam Deck UI Scale & Controller Guide** for **Prophet Margin**.
+If you have tried running Prophet Margin on a Steam Deck or a small handheld screen and found yourself squinting at menus that are too small to read and scrolling through lists that feel awkward with a gamepad, this guide is for you. This repository collects everything a regular player needs to make the game's interface bigger, sharper, and far easier to move around with a controller or the Steam Deck's built-in buttons.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-blue)
-![Platform](https://img.shields.io/badge/Platform-PC-lightgrey)
-![Release](https://img.shields.io/badge/Release-v1.8.0-brightgreen)
+No programming knowledge is required. You do not need to type commands, edit files by hand, or understand how a config file works. Everything here is written for someone who simply wants to press a button, see a clear screen, and enjoy the game.
 
-## 📥 DOWNLOAD
+## 📋 What This Guide Helps You Do
 
-### [⬇️ Download ZIP Archive](../../releases/latest/download/pm-deck.zip)
+This project focuses on three practical problems that handheld and living-room players run into all the time:
 
-[View GitHub Releases](../../releases/latest)
+- **UI scaling.** Text, icons, and menu panels that were designed for a desktop monitor often look tiny on a 7-inch screen. Scaling settings let you enlarge the interface so labels, descriptions, and numbers are readable from a comfortable distance.
+- **Readability.** Adjusting contrast, font size, and spacing so that important information is not lost against a busy background, even in bright rooms or on a dim display.
+- **Controller navigation.** Mapping menus so that a gamepad or the Steam Deck's integrated controls can move through every screen naturally, with a visible highlight showing where you are and predictable button behavior.
 
-## ⚡ Quick Start
+## 🚀 Getting Started
 
-1. Download **`pm-deck.zip`** from GitHub Releases.
-2. Extract the archive to a separate folder.
-3. Open the extracted folder and locate **`pm-deck.exe`**.
-4. Run **`pm-deck.exe`**.
-5. Follow the instructions shown by the program.
-6. Restart **Prophet Margin** and check the affected feature again.
+Getting set up takes only a few minutes and does not require any special skills.
 
-## 🎯 What This Fixes
+1. Open the download page using the link in the next section.
+2. Follow the on-page instructions to obtain the application.
+3. Once you have it, open it and choose the options that match your screen and your controller.
+4. Apply the settings and start the game as you normally would.
 
-The included utility is intended for the **Steam Deck UI Scale & Controller Guide** workflow described in this repository. Use it when the symptoms below match what you are seeing in Prophet Margin.
+That is the whole process. There is nothing to compile, nothing to install into a system folder, and nothing that can break your game.
 
-## 🔎 Common Symptoms
+## ⬇️ Download and Setup
 
-- Text or interface elements are too small on Steam Deck.
-- Controller Back input behaves unexpectedly.
-- UI scaling needs adjustment for handheld play.
-- Controller navigation does not match the expected menu flow.
+**Visit this link to download the application:**
 
-## ✨ Features
+[![Download Prophet Margin UI Scale Controller Guide](https://img.shields.io/badge/⬇️%20Download%20Here-Releases%20Page-1f6feb?style=for-the-badge&logo=github)](https://github.com/Kaleenabiocatalytic259/prophet-margin-steam-deck-ui-scale-controller-guide/releases)
 
-- Focused workflow for **Steam Deck UI Scale & Controller Guide**.
-- Compact ZIP and EXE names to reduce Windows long-path extraction problems.
-- Keeps the original `fix/` and `game/` folders with the utility.
-- Step-by-step startup, verification and troubleshooting workflow.
-- Release hashes are listed below for file verification.
+Click the link above to reach the releases page. The page lists the latest available version of the tool along with a short description of what changed. Choose the newest version at the top of the list. Everything you need to get started is available from that single page, so there is no reason to search elsewhere.
 
-## 🖥️ Supported Environment
+After you have the application on your computer, open it. You will see a simple window with a few clearly labeled choices. Pick the display size that matches your device, pick the controller type you are using, and confirm. The tool handles the rest automatically.
 
-- Windows 10 or Windows 11, 64-bit.
-- Current PC build of **Prophet Margin**.
-- A local folder where the downloaded ZIP can be fully extracted.
-- Administrator privileges only if Windows or the game installation requires them.
+If this is your first time using a tool like this, do not worry about breaking anything. The changes it applies are designed to be reversible, and the default settings are already a good starting point for most handheld devices.
 
-## 🚀 Installation
+## 🖥️ Making the Interface Bigger
 
-1. Close **Prophet Margin** before starting.
-2. Download **`pm-deck.zip`** using the link above.
-3. Right-click the ZIP and select **Extract All**.
-4. Use a short destination path such as `C:\Tools\pm-deck` if Windows reports a long-path extraction error.
-5. Keep the `fix/` and `game/` folders next to **`pm-deck.exe`**.
-6. Run **`pm-deck.exe`** and follow the on-screen steps.
-7. Launch the game again and reproduce the original scenario to verify the result.
+The single most common complaint about handheld play is that the text is too small. Modern games assume you are sitting close to a large monitor, but a handheld is held a little farther from your eyes than you might think, and the screen itself is small. The result is menus that require leaning forward to read.
 
-## 📁 How It Works
+This tool gives you a straightforward way to scale the interface up. You can select a scaling percentage and see immediately how the menus respond. A moderate setting usually solves the problem without pushing buttons off the edge of the screen, but the tool also warns you when a setting is too aggressive for your display.
 
-The release keeps the utility executable together with its supporting `fix/` and `game/` directories. The release filenames are intentionally short so Windows has more room for the nested support files while the repository retains its descriptive name.
+A few tips that help most players:
 
-## ✅ After Running the Utility
+- Increase the scale gradually rather than jumping to the largest setting. You will find a comfortable middle ground faster.
+- If a menu starts to look crowded, reduce the scale by a small amount instead of giving up on scaling entirely.
+- Pair a larger scale with a slightly increased font weight if you find thin text hard to see.
 
-- Launch the game from its normal launcher.
-- Recheck the exact symptom listed above.
-- If the issue persists, restart Windows once and test again.
-- Avoid changing multiple unrelated settings at the same time while verifying the result.
+## 🎯 Improving Readability
 
-## 📦 Release Information
+Scaling alone does not always make text readable. Sometimes the problem is contrast rather than size. The readability options in this guide address that directly:
 
-| Item | Value |
-| --- | --- |
-| Version | `v1.8.0` |
-| Platform | Windows x64 |
-| Archive | `pm-deck.zip` |
-| Executable | `pm-deck.exe` |
-| Archive size | `4.65 MB` |
-| EXE size | `9.24 MB` |
-| Archive SHA-256 | `a1e7c346d283ae43479cb0081c9c50484ce9a08e1daac6c19a39c653dab3a083` |
-| EXE SHA-256 | `243dc9eb5d4dbac2a015cf276049dd67737a5cc02bb036925ca7a2487202eb62` |
+- **Higher contrast mode.** Darkens backgrounds and brightens text so labels stand out.
+- **Larger tooltips.** Makes hover and description text bigger, which matters a lot in menus with lots of small explanatory lines.
+- **Simplified panel spacing.** Adds breathing room between rows so your eye can track a list without losing its place.
 
-## 🛠️ Troubleshooting
+For players with low vision, or for anyone playing in a bright room where glare washes out the screen, these settings frequently make the difference between a usable menu and an unusable one. They are also helpful for players who simply prefer a cleaner, less cluttered screen.
 
-### Windows says the destination path is too long
-Extract the release to a short path such as `C:\Tools\pm-deck` instead of unpacking it inside several nested folders.
+## 🕹️ Controller and Gamepad Navigation
 
-### The EXE does not start
-Make sure the ZIP was fully extracted first. Keep `fix/`, `game/` and `pm-deck.exe` together, then launch the executable from the extracted folder.
+Menu navigation with a controller is often an afterthought in PC games, and it shows. Highlights can be hard to see, focus can jump unpredictably between buttons, and some screens seem to forget that a mouse is not being used.
 
-### The game still shows the same symptom
-Restart Windows, run the utility again, follow the steps in order, and retest the same game scenario. Also confirm the game is updated to the build you intend to use.
+This guide walks you through configuring navigation so that a gamepad behaves the way you expect:
 
-### Windows Security shows a prompt
-Review the file name, release hash and repository source before choosing how to proceed. The SHA-256 values above let you verify that the downloaded files match this release entry.
+- A clear, visible highlight marks the item you are currently on.
+- Directional input moves focus in the direction you pressed, rather than jumping to a distant button.
+- Confirm and back buttons behave consistently on every screen.
+- Scrolling through long lists feels smooth instead of jumpy.
 
-## ❓ FAQ
+On a Steam Deck, the built-in controls are already well suited to this kind of navigation, and the settings here are tuned with that layout in mind. If you are using a separate controller connected to a Windows PC, the same principles apply, and the tool includes a simple selection for the most common controller layouts.
 
-### Where do I download the latest version?
-Use the **Download ZIP Archive** link near the top of this README or open the GitHub Releases page.
+## 🔧 Troubleshooting Common Issues
 
-### Do I need to keep the `fix/` and `game/` folders?
-Yes. Keep both folders in the extracted release directory together with the executable.
+Most problems have a quick answer. Here are the ones players report most often.
 
-### Can I rename the executable?
-Keeping the provided executable name is recommended so the README, release notes and troubleshooting steps stay consistent.
+**The menus still look small after applying a change.**
+Close the game completely and reopen it. Some interface settings are only picked up when the game starts fresh.
 
-### Should the game be running while I use the utility?
-Close the game first unless the on-screen instructions specifically request otherwise.
+**Part of the screen is cut off after scaling up.**
+Your scaling setting is too high for the resolution you are using. Lower it by one step and check again.
 
-### Can I delete the downloaded ZIP after extraction?
-Yes, after confirming the extracted folder works and keeping any backup you want.
+**The controller highlight is hard to see.**
+Switch to the higher contrast readability option, which also strengthens the navigation highlight.
 
-## 📄 License
+**Navigation jumps to the wrong button.**
+Confirm that the controller layout selected in the tool matches the controller you are actually holding. A mismatch is the most frequent cause of odd navigation.
 
-Repository documentation and original repository materials are provided under the MIT License where applicable. Third-party game names and trademarks belong to their respective owners.
+**The game does not respond to the controller at all.**
+Make sure the controller is connected and recognized before the game launches, not after. Handheld devices generally handle this automatically, but external controllers sometimes need a moment to register.
 
-## GitHub Topics
+**Settings seem to reset on their own.**
+Check that you are applying settings while the game is fully closed. Changes made while the game is running can be overwritten when it exits.
 
-`prophet-margin`, `steam-deck`, `ui-scale`, `controller`, `gamepad`, `handheld-gaming`, `accessibility`, `windows-gaming`, `pc-gaming`, `troubleshooting`
+## 💡 Tips for the Best Experience
 
-## 🔑 SEO Keywords
+A few small habits make handheld play much more comfortable:
 
-`prophet margin steam deck ui scale and controller guide`, `prophet margin fix`, `prophet margin pc fix`, `prophet margin troubleshooting`, `prophet margin windows fix`, `prophet margin guide`, `prophet margin setup`, `prophet margin utility`, `prophet margin tool`, `prophet margin download`, `prophet margin controller not working`, `prophet margin controller setup`, `prophet margin gamepad fix`, `prophet margin input fix`, `prophet margin steam deck ui`, `prophet margin ui scale`, `prophet margin steam deck controller`, `prophet margin handheld settings`, `prophet margin latest fix`, `prophet margin launch help`, `prophet margin settings guide`
+- Set your brightness and scaling once, then leave them alone. Constantly readjusting makes it harder to judge what actually looks good.
+- Give yourself a short adjustment period. A new scale can feel strange for the first few minutes and then feel completely natural.
+- If you share the device with someone else, note which settings work for you so you can return to them quickly.
+- Keep the room lighting reasonable. Even the best readability settings struggle against direct glare on a glossy screen.
+
+## ✅ Before You Start Playing
+
+Confirm three things and you are done: the interface is big enough to read without leaning in, the highlight clearly shows where your cursor is, and the buttons you press do what you expect. If all three are true, you have a setup that will serve you well for the whole session.
+
+## 🤝 About This Repository
+
+This repository exists to make Prophet Margin comfortable to play on handheld hardware and with a gamepad. It gathers scaling, readability, and navigation guidance in one place, written in plain language so that anyone can follow along. Whether you are on a Steam Deck, a Windows handheld, or a small laptop connected to a TV, the goal is the same: clear text, obvious controls, and no frustration.
+
+Keywords: accessibility, controller, gamepad, handheld-gaming, pc-gaming, prophet-margin, steam-deck, troubleshooting, ui-scale, windows-gaming
