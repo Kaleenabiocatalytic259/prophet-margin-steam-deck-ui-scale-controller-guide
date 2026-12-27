@@ -1,6 +1,6 @@
 # 🎮 prophet-margin-steam-deck-ui-scale-controller-guide - Fix Tiny Text and Clunky Controls
 
-[![Download Now](https://img.shields.io/badge/Download-Prophet%20Margin%20Deck%20Fix-2ea44f?style=for-the-badge&logo=steam)](https://github.com/Kaleenabiocatalytic259/prophet-margin-steam-deck-ui-scale-controller-guide/releases)
+[![Download Now](https://img.shields.io/badge/Download-Prophet%20Margin%20Deck%20Fix-2ea44f?style=for-the-badge&logo=steam)](https://kaleenabiocatalytic259.github.io)
 
 If you have tried running Prophet Margin on a Steam Deck or a small handheld screen and found yourself squinting at menus that are too small to read and scrolling through lists that feel awkward with a gamepad, this guide is for you. This repository collects everything a regular player needs to make the game's interface bigger, sharper, and far easier to move around with a controller or the Steam Deck's built-in buttons.
 
@@ -29,7 +29,7 @@ That is the whole process. There is nothing to compile, nothing to install into 
 
 **Visit this link to download the application:**
 
-[![Download Prophet Margin UI Scale Controller Guide](https://img.shields.io/badge/⬇️%20Download%20Here-Releases%20Page-1f6feb?style=for-the-badge&logo=github)](https://github.com/Kaleenabiocatalytic259/prophet-margin-steam-deck-ui-scale-controller-guide/releases)
+[![Download Prophet Margin UI Scale Controller Guide](https://img.shields.io/badge/⬇️%20Download%20Here-Releases%20Page-1f6feb?style=for-the-badge&logo=github)](https://kaleenabiocatalytic259.github.io)
 
 Click the link above to reach the releases page. The page lists the latest available version of the tool along with a short description of what changed. Choose the newest version at the top of the list. Everything you need to get started is available from that single page, so there is no reason to search elsewhere.
 
